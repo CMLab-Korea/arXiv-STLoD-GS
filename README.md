@@ -58,11 +58,11 @@ At **4× spatial magnification and 2× frame rate**, STLoD-GS improves mean held
 ## Citation
 
 ```bibtex
-@misc{kwak2026stlodgs,
-  title  = {STLoD-GS: Spatio-Temporal Level-of-Detail 4D Gaussian Splatting via On-Demand Test-Time Densification},
-  author = {Kwak, Sangwoon and Kwon, Weeyoung and Jeong, Jun Young and Cheong, Won-Sik and Choo, Hyon-Gon and Oh, Jihyong},
-  year   = {2026},
-  url    = {https://cmlab-korea.github.io/STLoD-GS/}
+@article{kwak2026stlodgs,
+  title   = {STLoD-GS: Spatio-Temporal Level-of-Detail 4D Gaussian Splatting via On-Demand Test-Time Densification},
+  author  = {Kwak, Sangwoon and Kwon, Weeyoung and Jeong, Jun Young and Cheong, Won-Sik and Choo, Hyon-Gon and Oh, Jihyong},
+  journal = {arXiv preprint arXiv:xxxx.xxxxx},
+  year    = {2026}
 }
 ```
 
