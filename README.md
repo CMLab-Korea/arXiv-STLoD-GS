@@ -13,7 +13,7 @@
 
 [![Project Page](https://img.shields.io/badge/Project-Page-1E90FF)](https://cmlab-korea.github.io/STLoD-GS/)
 ![arXiv forthcoming](https://img.shields.io/badge/arXiv-forthcoming-b31b1b)
-[![GitHub stars](https://img.shields.io/github/stars/CMLab-Korea/arXiv-STLoD-GS?style=social)](https://github.com/CMLab-Korea/arXiv-STLoD-GS/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/CMLab-Korea/arXiv-STLoD-GS?style=social&cacheSeconds=1800)](https://github.com/CMLab-Korea/arXiv-STLoD-GS/stargazers)
 
 This repository will host the official PyTorch implementation of **STLoD-GS**.
 
