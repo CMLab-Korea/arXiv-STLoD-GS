@@ -5,7 +5,7 @@
 [**Jun Young Jeong**](https://ksp.etri.re.kr/ksp/user/7891e7f4-9124-43ef-8759-f1164a8956da)<sup>1</sup>,
 [**Won-Sik Cheong**](https://ksp.etri.re.kr/ksp/user/a644ddcf-a071-471f-a03b-09a01d64c0c1)<sup>1</sup>,
 [**Hyon-Gon Choo**](https://ksp.etri.re.kr/ksp/user/79b85f7e-56c8-4517-a67d-63bab2e5e2d6)<sup>1</sup>,
-[**Jihyong Oh**](https://sites.google.com/view/ozbro/)<sup>2†</sup>
+[**Jihyong Oh**](https://cmlab-korea.github.io/people.html)<sup>2†</sup>
 
 <sup>1</sup> Electronics and Telecommunications Research Institute (ETRI)<br>
 <sup>2</sup> Creative Vision and Multimedia Lab (CMLab), Chung-Ang University<br>
