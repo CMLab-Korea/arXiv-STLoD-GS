@@ -47,7 +47,7 @@ The stored model contains the hybrid base and two small networks. Child Gaussian
 
 ## Results
 
-At **4× spatial magnification and 2× frame rate**, STLoD-GS improves mean held-out PSNR by **0.49 dB** over FreeTimeGS. The mean stored model size across 24 scenes is **53.7 MB**, compared with **60.8 MB** for FreeTimeGS. [Main paper, Table 1](https://cmlab-korea.github.io/STLoD-GS/#results)
+At **4× spatial magnification and 2× frame rate**, STLoD-GS achieves the highest mean PSNR (**25.74 dB**) and the lowest mean LPIPS (**0.268**) among the evaluated methods on held-out views across 24 scenes. The stored model averages **53.7 MB** per scene. [Main paper, Table 1](https://cmlab-korea.github.io/STLoD-GS/#results)
 
 - [Overview video](https://cmlab-korea.github.io/STLoD-GS/#overview) — See how spatial splitting and temporal relocation affect a rendered sequence.
 - [Demo videos](https://cmlab-korea.github.io/STLoD-GS/#demos) — Compare zoom and slow-motion renderings with the baselines along the same camera path.
