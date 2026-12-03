@@ -12,7 +12,7 @@
 <sup>*</sup> Equal contribution · <sup>†</sup> Corresponding author
 
 [![Project Page](https://img.shields.io/badge/Project-Page-1E90FF)](https://cmlab-korea.github.io/STLoD-GS/)
-![arXiv forthcoming](https://img.shields.io/badge/arXiv-forthcoming-b31b1b)
+[![arXiv:2612.03230](https://img.shields.io/badge/arXiv-2612.03230-b31b1b)](https://arxiv.org/abs/2612.03230)
 [![GitHub stars](https://img.shields.io/github/stars/CMLab-Korea/arXiv-STLoD-GS?style=social&cacheSeconds=1800)](https://github.com/CMLab-Korea/arXiv-STLoD-GS/stargazers)
 
 This repository will host the official PyTorch implementation of **STLoD-GS**.
@@ -61,7 +61,7 @@ At **4× spatial magnification and 2× frame rate**, STLoD-GS achieves the highe
 @article{kwak2026stlodgs,
   title   = {STLoD-GS: Spatio-Temporal Level-of-Detail 4D Gaussian Splatting via On-Demand Test-Time Densification},
   author  = {Kwak, Sangwoon and Kwon, Weeyoung and Jeong, Jun Young and Cheong, Won-Sik and Choo, Hyon-Gon and Oh, Jihyong},
-  journal = {arXiv preprint arXiv:xxxx.xxxxx},
+  journal = {arXiv preprint arXiv:2612.03230},
   year    = {2026}
 }
 ```
